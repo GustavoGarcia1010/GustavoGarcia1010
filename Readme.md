@@ -9,20 +9,20 @@ Desenvolvedor Full Stack focado em construir soluções eficientes e funcionais 
 ## 🌐 Conecte-se Comigo
 
 <p align="left">
-  <a href="https://linkedin.com/in/SEU_USER" target="_blank">
+  <a href="https://www.linkedin.com/in/gustavo-veri-9925943a9/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
-  <a href="https://twitter.com/SEU_USER" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter/X-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter/X Badge"/>
+<a href="mailto:gustavoverigarcia@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
   </a>
-  <a href="https://SEU_SITE.com" target="_blank">
+  <a href="https://gustavoveri-portfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website Badge"/>
   </a>
 </p>
 
 ---
 
-## 🧠 O Que Eu Faço
+## 🧠 O Que Eu Faço?
 
 * 🚀 **Desenvolvimento Frontend:** Criação de interfaces modernas, responsivas e dinâmicas utilizando React.js e Next.js.
 * ⚙️ **Desenvolvimento Backend:** Construção de APIs RESTful estruturadas e escaláveis com C# .NET e Node.js.
