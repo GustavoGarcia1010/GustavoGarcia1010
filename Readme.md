@@ -49,6 +49,7 @@ Desenvolvedor Full Stack focado em construir soluções eficientes e funcionais 
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
   <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
@@ -72,6 +73,6 @@ Desenvolvedor Full Stack focado em construir soluções eficientes e funcionais 
 
 ## 🚀 Filosofia
 
-> "Código não serve apenas para resolver problemas. Serve para construir soluções funcionais que escalam, duram e geram valor real para o negócio."
+> "Sempre aprendendo com quem sabe mais e compartilhando com quem sabe menos."
 
 ⭐ *Se você gostou de algum dos meus projetos, deixe uma estrela!* 🤝 *Sempre aberto a novas oportunidades profissionais, colaborações em projetos e troca de conhecimentos na área. Vamos conversar!*
