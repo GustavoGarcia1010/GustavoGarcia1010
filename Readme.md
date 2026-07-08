@@ -60,17 +60,6 @@ Desenvolvedor Full Stack focado em construir soluções eficientes e funcionais 
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
 
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GustavoGarcia1010&show_icons=true&theme=tokyonight&count_private=true" alt="Estatísticas do GitHub do Gustavo" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USER_AQUI&layout=compact&theme=tokyonight" alt="Linguagens Mais Usadas" width="48%" />
-</p>
-
----
-
 ## 🚀 Filosofia
 
 > "Sempre aprendendo com quem sabe mais e compartilhando com quem sabe menos."
