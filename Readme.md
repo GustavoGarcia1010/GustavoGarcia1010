@@ -1,67 +1,52 @@
-# Olá 👋, eu sou o Gustavo Garcia Véri
-
-### **Desenvolvedor Full Stack Júnior | JavaScript | TypeScript | React.js | C# .NET**
-
-Desenvolvedor Full Stack focado em construir soluções eficientes e funcionais no ecossistema de JavaScript/TypeScript e .NET. Dedicado a aplicar boas práticas de desenvolvimento, criar interfaces dinâmicas, arquitetar APIs robustas e colaborar ativamente para entregar valor real aos projetos e ao negócio.
-
----
-
-## 🌐 Conecte-se Comigo
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/gustavo-veri-9925943a9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-<a href="mailto:gustavoverigarcia@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge"/>
-  </a>
-  <a href="https://gustavoveri-portfolio.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website Badge"/>
-  </a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="860" alt="Gustavo Garcia Véri, Desenvolvedor Full Stack Júnior: JavaScript, TypeScript, React.js e C# .NET">
+  </picture>
 </p>
 
----
-
-## 🧠 O Que Eu Faço?
-
-* 🚀 **Desenvolvimento Frontend:** Criação de interfaces modernas, responsivas e dinâmicas utilizando React.js e Next.js.
-* ⚙️ **Desenvolvimento Backend:** Construção de APIs RESTful estruturadas e escaláveis com C# .NET e Node.js.
-* 🧩 **Arquitetura & Clean Code:** Aplicação prática de padrões de projeto e código limpo para garantir a manutenibilidade dos sistemas.
-* 💾 **Persistência de Dados:** Modelagem, integração e manipulação de bancos de dados relacionais com PostgreSQL e MySQL.
-* 🤖 **DevOps & Automação:** Uso de contêineres com Docker e esteiras de CI/CD para otimizar os fluxos de deploy.
-* 🏗️ **Produtos & SaaS:** Desenvolvimento de funcionalidades focadas na experiência do usuário e regras de negócio escaláveis.
-
----
-
-## 🛠️ Stack Tecnológica
-
-### **Frontend**
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/gustavo-veri-9925943a9/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/botao-linkedin-dark.svg"><img src="./assets/botao-linkedin-light.svg" width="32%" alt="LinkedIn"></picture></a>
+  <a href="mailto:gustavoverigarcia@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/botao-email-dark.svg"><img src="./assets/botao-email-light.svg" width="32%" alt="E-mail"></picture></a>
+  <a href="https://gustavoveri-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/botao-portfolio-dark.svg"><img src="./assets/botao-portfolio-light.svg" width="32%" alt="Portfólio"></picture></a>
 </p>
 
-### **Backend & Bancos de Dados**
-<p align="left">
-  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+Olá! Eu construo soluções eficientes e funcionais no ecossistema JavaScript/TypeScript e .NET. Crio interfaces dinâmicas, arquiteto APIs robustas e colaboro com o time para entregar valor real aos projetos e ao negócio.
+
+## O que eu faço
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pilha-dark.svg">
+    <img src="./assets/pilha-light.svg" width="860" alt="Pilha full stack em três camadas. Interface: React.js, Next.js e TypeScript. API: C# .NET e Node.js. Dados: PostgreSQL, SQL Server e MySQL.">
+  </picture>
 </p>
 
-### **DevOps & Ferramentas**
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+- **Frontend:** interfaces modernas, responsivas e dinâmicas com React.js e Next.js.
+- **Backend:** APIs RESTful estruturadas e escaláveis com C# .NET e Node.js.
+- **Dados:** modelagem, integração e manipulação de bancos relacionais com PostgreSQL, SQL Server e MySQL.
+- **Arquitetura e Clean Code:** padrões de projeto e código limpo para manter os sistemas fáceis de evoluir.
+- **DevOps e automação:** contêineres com Docker e esteiras de CI/CD para otimizar os deploys.
+- **Produtos e SaaS:** funcionalidades focadas na experiência do usuário e em regras de negócio escaláveis.
+
+## Tecnologias
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tecnologias-dark.svg">
+    <img src="./assets/tecnologias-light.svg" width="860" alt="Carrossel 3D com as tecnologias listadas abaixo">
+  </picture>
 </p>
 
-## 🚀 Filosofia
+| Área | Ferramentas |
+| :-- | :-- |
+| **Frontend** | JavaScript, TypeScript, React, Next.js |
+| **Backend** | C#, .NET, Node.js |
+| **Bancos de dados** | PostgreSQL, SQL Server, MySQL |
+| **DevOps e ferramentas** | Docker, Git, GitHub Actions |
+
+## Filosofia
 
 > "Sempre aprendendo com quem sabe mais e compartilhando com quem sabe menos."
 
-⭐ *Se você gostou de algum dos meus projetos, deixe uma estrela!* 🤝 *Sempre aberto a novas oportunidades profissionais, colaborações em projetos e troca de conhecimentos na área. Vamos conversar!*
+Estou aberto a novas oportunidades profissionais, colaborações em projetos e troca de conhecimentos. [Vamos conversar!](mailto:gustavoverigarcia@gmail.com) E, se gostar de algum dos meus projetos, deixe uma estrela ⭐

@@ -1,0 +1,11 @@
+{
+  "name": "readme-svgs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gerar": "node gerar-svgs.mjs"
+  },
+  "dependencies": {
+    "fontkit": "^3.1.1"
+  }
+}
