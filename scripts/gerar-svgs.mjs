@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url'
 // ───────────── Conteúdo (edite aqui) ─────────────
 const NOME = ['GUSTAVO', 'GARCIA VÉRI']
 const CARGO = 'Desenvolvedor Full Stack Júnior'
-const RESUMO = 'JavaScript, TypeScript, React.js e C# .NET'
+const RESUMO = 'C# .NET, Python, JavaScript, TypeScript e React.js'
 
 const CAMADAS = [
   ['Interface', 'React.js, Next.js, TypeScript'],
@@ -19,12 +19,20 @@ const CAMADAS = [
   ['Dados', 'PostgreSQL, SQL Server, MySQL'],
 ]
 
+// Do nível externo para o núcleo
+const ARQUITETURA = [
+  ['Infraestrutura', 'Banco de dados, serviços externos'],
+  ['Apresentação', 'Controllers, endpoints'],
+  ['Aplicação', 'Casos de uso'],
+  ['Domínio', 'Entidades e regras de negócio (DDD)'],
+]
+
 // [rótulo, ícone no simple-icons]
 const TECNOLOGIAS = [
-  ['JavaScript', 'javascript'], ['TypeScript', 'typescript'], ['React', 'react'],
-  ['Next.js', 'nextdotjs'], ['.NET', 'dotnet'], ['C#', 'csharp'], ['Node.js', 'nodedotjs'],
+  ['C#', 'csharp'], ['.NET', 'dotnet'], ['Python', 'python'], ['JavaScript', 'javascript'],
+  ['TypeScript', 'typescript'], ['React', 'react'], ['Next.js', 'nextdotjs'], ['Node.js', 'nodedotjs'], ['Axios', 'axios'],
   ['PostgreSQL', 'postgresql'], ['SQL Server', 'microsoftsqlserver'], ['MySQL', 'mysql'],
-  ['Docker', 'docker'], ['Git', 'git'], ['GitHub Actions', 'githubactions'],
+  ['Docker', 'docker'], ['Git', 'git'], ['GitHub Actions', 'githubactions'], ['Azure DevOps', 'azuredevops'],
 ]
 
 const BOTOES = [
@@ -243,7 +251,7 @@ function pilha(tema, c) {
 function carrossel(tema, c) {
   const W = 860, H = 400, N = TECNOLOGIAS.length
   const E = rad(16), sE = Math.sin(E), cE = Math.cos(E)
-  const R = 392, L = 166, A = 156, T = N * 3
+  const R = 392, L = 142, A = 156, T = N * 3
   const face = (nome, raio) => quadros(nome, 104, (t) => {
     const p = 2 * Math.PI * t
     return `transform:${matriz(Math.cos(p), -Math.sin(p) * sE, 0, cE, raio * Math.sin(p), raio * Math.cos(p) * sE)}`
@@ -257,7 +265,7 @@ function carrossel(tema, c) {
   const caixa = (f, extra = '') => `<rect x="${-L / 2}" y="${-A / 2}" width="${L}" height="${A}" rx="10" fill="${f}" ${extra}/>`
   const itens = TECNOLOGIAS.map(([rot, ic], i) => ({
     atraso: `style="animation-delay:${n(-(i * T) / N)}s"`,
-    arte: `<path transform="translate(-32,-52) scale(2.667)" d="${icones[ic]}"/><path transform="translate(0,52)" d="${texto(rot, rot.length > 11 ? 19 : 22, { w: 600, ancora: 'middle' }).d}"/>`,
+    arte: `<path transform="translate(-32,-52) scale(2.667)" d="${icones[ic]}"/><path transform="translate(0,52)" d="${texto(rot, rot.length > 11 ? 17 : 21, { w: 600, ancora: 'middle' }).d}"/>`,
   }))
   const tras = itens.map((it) => `<g ${it.atraso}><g class="fr">${caixa(c.placaVerso, `stroke="${c.traco}" stroke-width="1.5"`)}</g></g>`).join('')
   const frente = itens.map((it, i) => `<g ${it.atraso}><g class="vis"><g class="fu">${caixa(misturar(c.fundoLado, c.acento, 0.6))}</g>`
@@ -269,7 +277,73 @@ function carrossel(tema, c) {
     `<g transform="translate(430,196)">${tras}${frente}</g>`)
 }
 
-// ───────────── 4. Botões ─────────────
+// ───────────── 4. Clean Architecture: níveis concêntricos ─────────────
+function arquitetura(tema, c) {
+  const W = 860, H = 440, sE = 0.42, h = 34, vao = 58
+  const raios = [200, 150, 102, 56]
+  const css = '@keyframes gira{to{transform:rotate(360deg)}}.gira{animation:gira 40s linear infinite}'
+    + '@keyframes sobe{from{transform:translateY(0)}to{transform:translateY(-14px)}}.nv{animation:sobe 5s ease-in-out -4s infinite alternate}'
+    + '@keyframes entra{0%{transform:translateX(0);opacity:0}25%,75%{opacity:1}100%{transform:translateX(-34px);opacity:0}}.entra{animation:entra 2.4s ease-in infinite}'
+  const nivel = (r, i) => {
+    const nucleo = i === raios.length - 1
+    const ry = r * sE
+    const lado = nucleo ? misturar(c.fundoLado, c.acento, 0.45) : 'url(#lado)'
+    let s = '<path d="M' + -r + ' 0V' + h + 'A' + r + ' ' + n(ry) + ' 0 0 0 ' + r + ' ' + h + 'V0Z" fill="' + lado + '"/>'
+    s += '<g transform="scale(1,' + sE + ')"><circle r="' + r + '" fill="' + (nucleo ? c.acento : c.topo) + '" stroke="' + (nucleo ? c.acento : c.traco) + '" stroke-width="2"/><g class="gira">'
+    if (nucleo) s += '<circle r="34" fill="none" stroke="' + c.topo + '" stroke-width="6" stroke-dasharray="26.7 26.7"/>'
+    else {
+      s += '<circle r="' + (r - 9) + '" fill="none" stroke="' + c.bloco + '" stroke-width="8" stroke-dasharray="3 ' + n((2 * Math.PI * (r - 9)) / 48 - 3) + '"/>'
+      // dependências apontam para dentro
+      for (let k = 0; k < 6; k++) s += '<g transform="rotate(' + (k * 60 + i * 30) + ') translate(' + (r - 14) + ',0)"><path class="entra" style="animation-delay:' + n(-k * 0.4) + 's" d="M0-7L-12 0L0 7Z" fill="' + c.acento + '"/></g>'
+    }
+    return s + '</g></g>'
+  }
+  const rotulo = (r, [t, s]) => '<path d="M' + (r + 8) + ' 8H250" stroke="' + c.suave + '" stroke-width="1.5"/><circle cx="' + (r + 8) + '" cy="8" r="4" fill="' + c.acento + '"/>'
+    + '<path transform="translate(264,8)" d="' + texto(t, 30, { w: 700 }).d + '" fill="' + c.tinta + '"/><path transform="translate(264,33)" d="' + texto(s, 19, { w: 400 }).d + '" fill="' + c.suave + '"/>'
+  let corpo = ''
+  raios.forEach((r, i) => { corpo += (i ? '<g class="nv"><g transform="translate(0,' + -vao + ')">' : '<g>') + nivel(r, i) + rotulo(r, ARQUITETURA[i]) })
+  corpo += '</g>' + '</g></g>'.repeat(raios.length - 1)
+  svg('arquitetura', tema, [W, H], 'Clean Architecture com DDD: ' + ARQUITETURA.map((a) => a[0]).join(', '), css,
+    '<linearGradient id="lado"><stop stop-color="' + c.ladoEscuro + '"/><stop offset=".75" stop-color="' + c.ladoClaro + '"/><stop offset="1" stop-color="' + c.ladoEscuro + '"/></linearGradient>',
+    '<g transform="translate(226,290)">' + corpo + '</g>')
+}
+
+// ───────────── 5. Infraestrutura: caminho de uma requisição ─────────────
+function infra(tema, c) {
+  const W = 860, H = 430, sE = 0.5, cE = 0.866, T = 16, N = 6, TP = 6
+  const pontos = { cliente: [90, 200], limite: [300, 200], balanceador: [520, 200] }
+  const servidores = [[755, 85], [755, 200], [755, 315]]
+  const caixa = (k, a) => quadros(k, 72, (t) => {
+    const p = 2 * Math.PI * t
+    return 'transform:' + matriz(Math.cos(p), -Math.sin(p) * sE, 0, cE, a * Math.sin(p), a * Math.cos(p) * sE)
+      + ';fill:' + misturar(c.ladoEscuro, c.ladoClaro, 0.5 + 0.5 * Math.sin(p - rad(25))) + ';opacity:' + (Math.cos(p) > -0.05 ? 1 : 0)
+  }) + '.' + k + '{animation:' + k + ' ' + T + 's linear infinite}'
+  const rota = (s) => [pontos.cliente, pontos.limite, pontos.balanceador, s]
+  const css = caixa('cx', 40) + caixa('sv', 34)
+    + '@keyframes rot{to{transform:rotate(-360deg)}}.rot{animation:rot ' + T + 's linear infinite}'
+    + servidores.map((s, i) => '@keyframes r' + i + '{' + rota(s).map(([x, y], k) => n(k * 100 / 3) + '%{transform:translate(' + x + 'px,' + y + 'px)}').join('') + '}.r' + i + '{animation:r' + i + ' ' + TP + 's linear infinite}').join('')
+    + '@keyframes nega{0%{transform:translate(90px,200px);opacity:1}33.3%{transform:translate(262px,200px);opacity:1}50%{transform:translate(215px,105px);opacity:0}100%{transform:translate(215px,105px);opacity:0}}.nega{animation:nega ' + TP + 's linear infinite}'
+  const no = ([x, y], k, a, alt, tampa) => {
+    const topo = -(alt * cE) / 2
+    return '<g transform="translate(' + x + ',' + n(y + topo) + ')">'
+      + [0, 1, 2, 3].map((i) => '<rect class="' + k + '" style="animation-delay:' + -(i * T) / 4 + 's" x="' + -a + '" width="' + 2 * a + '" height="' + alt + '"/>').join('')
+      + '<g transform="scale(1,' + sE + ')"><g class="rot"><rect x="' + -a + '" y="' + -a + '" width="' + 2 * a + '" height="' + 2 * a + '" fill="' + c.topo + '" stroke="' + c.traco + '" stroke-width="2"/>' + tampa + '</g></g></g>'
+  }
+  const traco = (d) => '<path d="' + d + '" fill="none" stroke="' + c.acento + '" stroke-width="6"/>'
+  const nome = (t, x, y, cor = c.tinta, tam = 23) => '<path transform="translate(' + x + ',' + y + ')" d="' + texto(t, tam, { w: 600, ancora: 'middle' }).d + '" fill="' + cor + '"/>'
+  const linhas = servidores.map(([x, y]) => 'M520 200L' + x + ' ' + y).join('')
+  const pulsos = servidores.map((_, i) => [0, 1].map((j) => '<circle class="r' + i + '" style="animation-delay:' + n(-(i + j * 3) * TP / N) + 's" r="6" fill="' + c.acento + '"/>').join('')).join('')
+    + [0.5, 3.5].map((k) => '<circle class="nega" style="animation-delay:' + n(-k * TP / N) + 's" r="6" fill="' + c.suave + '"/>').join('')
+  svg('infra', tema, [W, H], 'Requisições passam pelo rate limit e o load balancer as distribui entre as instâncias', css, '',
+    '<path d="M90 200H520' + linhas + '" fill="none" stroke="' + c.traco + '" stroke-width="2"/>' + pulsos
+    + no(pontos.cliente, 'cx', 40, 26, traco('M-22-14H22V14H-22Z'))
+    + no(pontos.limite, 'cx', 40, 74, traco('M-24-20H24L6 4V24H-6V4Z'))
+    + no(pontos.balanceador, 'cx', 40, 74, traco('M0 26V0M0 0L-22-24M0 0V-26M0 0L22-24'))
+    + servidores.map((s) => no(s, 'sv', 34, 50, traco('M-18-10H18M-18 10H18'))).join('')
+    + nome('Cliente', 90, 280) + nome('Rate Limit', 300, 280) + nome('Load Balancer', 520, 280) + nome('Instâncias', 755, 400) + nome('429: excesso recusado', 215, 90, c.suave, 20))
+}
+
+// ───────────── 6. Botões ─────────────
 function botao(tema, c, [arq, rot, ic], i) {
   const W = 270, H = 96, L = 226, A = 60
   const ex = extrusao({ id: 'b', camadas: 14, passo: 1.6, giro: 20, inclinacao: -20, varia: 6, T: 8, fase: 0.12 + i * 0.12 })
@@ -287,5 +361,7 @@ for (const [tema, c] of Object.entries(TEMAS)) {
   hero(tema, c)
   pilha(tema, c)
   carrossel(tema, c)
+  arquitetura(tema, c)
+  infra(tema, c)
   BOTOES.forEach((b, i) => botao(tema, c, b, i))
 }
