@@ -1,8 +1,17 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <img src="./assets/hero-light.svg" width="860" alt="Gustavo Garcia Véri, Desenvolvedor Full Stack Júnior: C# .NET, Python, JavaScript, TypeScript e React.js">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/nome-dark-parado.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/nome-light-parado.webp">
+    <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="./assets/nome-dark.avif">
+    <source type="image/avif" srcset="./assets/nome-light.avif">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/nome-dark.webp">
+    <img src="./assets/nome-light.webp" width="860" alt="Gustavo Garcia Véri: o nome em letras 3D emerge da página, que se comporta como um líquido">
   </picture>
+</p>
+
+<p align="center">
+  <b>Desenvolvedor Full Stack Júnior</b><br>
+  C# .NET, Python, JavaScript, TypeScript e React.js
 </p>
 
 <p align="center">
@@ -85,5 +94,18 @@ Olá! Eu construo soluções eficientes e funcionais com C# .NET, Python e o eco
 ## Filosofia
 
 > "Sempre aprendendo com quem sabe mais e compartilhando com quem sabe menos."
+
+<p align="center">
+  <a href="mailto:gustavoverigarcia@gmail.com">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/porta-dark-parado.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/porta-light-parado.webp">
+      <source type="image/avif" media="(prefers-color-scheme: dark)" srcset="./assets/porta-dark.avif">
+      <source type="image/avif" srcset="./assets/porta-light.avif">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/porta-dark.webp">
+      <img src="./assets/porta-light.webp" width="860" alt="Uma porta se abre para um mundo de cabeça para baixo, onde há outra porta, sem fim">
+    </picture>
+  </a>
+</p>
 
 Estou aberto a novas oportunidades profissionais, colaborações em projetos e troca de conhecimentos. [Vamos conversar!](mailto:gustavoverigarcia@gmail.com) E, se gostar de algum dos meus projetos, deixe uma estrela ⭐
